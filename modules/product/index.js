@@ -58,7 +58,7 @@ const ProductView = ({ slug }) => {
           (product) =>
             product.product_id === slug ||
             product.product_id.toString() === slug ||
-            product.name.toLowerCase().replace(/[^a-z0-9]+/g, "-") === slug
+            product.name.toLowerCase().replace(/[^a-z0-9]+/g, "-") === slug,
         );
 
         if (foundProduct) {
@@ -81,10 +81,10 @@ const ProductView = ({ slug }) => {
                           .replace("/view", "")
                           .replace(
                             "https://drive.google.com/file/d/",
-                            "https://drive.google.com/uc?export=view&id="
+                            "https://drive.google.com/uc?export=view&id=",
                           )
                           .replace("/view", "")
-                      : img
+                      : img,
                   )
                 : [],
             colors: [
@@ -315,7 +315,7 @@ const ProductView = ({ slug }) => {
 
     try {
       const selectedLens = product.lensOptions.find(
-        (lens) => lens.id === selectedLensType
+        (lens) => lens.id === selectedLensType,
       );
       const lensPrice = selectedLens ? selectedLens.price : 0;
       const photochromaticPrice = photochromaticOption ? 700 : 0;
@@ -358,8 +358,8 @@ Please confirm this order.
 Visit our store to choose your second frame, schedule an appointment, or contact our team for a video call consultation to select your second frame.`;
 
       // Redirect to WhatsApp
-      const whatsappUrl = `https://wa.me/919270906660?text=${encodeURIComponent(
-        message
+      const whatsappUrl = `https://wa.me/917350906660?text=${encodeURIComponent(
+        message,
       )}`;
       window.open(whatsappUrl, "_blank");
 
@@ -382,7 +382,7 @@ Visit our store to choose your second frame, schedule an appointment, or contact
 
   const handleBuyNow = () => {
     const selectedLens = product.lensOptions.find(
-      (lens) => lens.id === selectedLensType
+      (lens) => lens.id === selectedLensType,
     );
     const lensPrice = selectedLens ? selectedLens.price : 0;
     const photochromaticPrice = photochromaticOption ? 700 : 0;
@@ -425,8 +425,8 @@ I want to buy this product now. Please process my order.
 Visit our store to choose your second frame, schedule an appointment, or contact our team for a video call consultation to select your second frame.`;
 
     // Redirect to WhatsApp
-    const whatsappUrl = `https://wa.me/919270906660?text=${encodeURIComponent(
-      message
+    const whatsappUrl = `https://wa.me/917350906660?text=${encodeURIComponent(
+      message,
     )}`;
     window.open(whatsappUrl, "_blank");
 
@@ -738,7 +738,7 @@ Visit our store to choose your second frame, schedule an appointment, or contact
                 {selectedLensType ? (
                   (() => {
                     const selectedLens = product.lensOptions.find(
-                      (lens) => lens.id === selectedLensType
+                      (lens) => lens.id === selectedLensType,
                     );
                     if (selectedLens) {
                       const lensPrice = selectedLens.price;
@@ -894,14 +894,14 @@ Visit our store to choose your second frame, schedule an appointment, or contact
                       >
                         {category} Lenses
                       </button>
-                    )
+                    ),
                   )}
                 </div>
 
                 {/* Show lenses for selected category only */}
                 {(() => {
                   const categoryLenses = product.lensOptions.filter(
-                    (lens) => lens.category === selectedLensCategory
+                    (lens) => lens.category === selectedLensCategory,
                   );
                   if (categoryLenses.length === 0) return null;
 
@@ -1128,7 +1128,7 @@ Visit our store to choose your second frame, schedule an appointment, or contact
               className="product-view__buy-one-get-one"
               onClick={() => {
                 const selectedLens = product.lensOptions.find(
-                  (lens) => lens.id === selectedLensType
+                  (lens) => lens.id === selectedLensType,
                 );
                 const lensPrice = selectedLens ? selectedLens.price : 0;
                 const photochromaticPrice = photochromaticOption ? 700 : 0;
@@ -1171,8 +1171,8 @@ I'm interested in the Buy 1 Get 1 Free offer for this product. Please provide av
 Visit our store to choose your second frame, schedule an appointment, or contact our team for a video call consultation to select your second frame.`;
 
                 // Redirect to WhatsApp
-                const whatsappUrl = `https://wa.me/919270906660?text=${encodeURIComponent(
-                  message
+                const whatsappUrl = `https://wa.me/917350906660?text=${encodeURIComponent(
+                  message,
                 )}`;
                 window.open(whatsappUrl, "_blank");
 
@@ -1255,7 +1255,7 @@ Visit our store to choose your second frame, schedule an appointment, or contact
                 className="buy-one-get-one__confirm"
                 onClick={() => {
                   const selectedLens = product.lensOptions.find(
-                    (lens) => lens.id === selectedLensType
+                    (lens) => lens.id === selectedLensType,
                   );
                   const lensPrice = selectedLens ? selectedLens.price : 0;
                   const photochromaticPrice = photochromaticOption ? 700 : 0;
@@ -1307,8 +1307,8 @@ I want to avail the Buy 1 Get 1 Free offer. Please confirm my order.
 Visit our store to choose your second frame, schedule an appointment, or contact our team for a video call consultation to select your second frame.`;
 
                   // Redirect to WhatsApp
-                  const whatsappUrl = `https://wa.me/919270906660?text=${encodeURIComponent(
-                    message
+                  const whatsappUrl = `https://wa.me/917350906660?text=${encodeURIComponent(
+                    message,
                   )}`;
                   window.open(whatsappUrl, "_blank");
 

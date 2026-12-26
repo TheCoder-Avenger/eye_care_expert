@@ -4,7 +4,7 @@ import { useEffect } from "react";
 import Image from "next/image";
 import "./style.scss";
 
-const STORE_WHATSAPP_NUMBER = "919270906660";
+const STORE_WHATSAPP_NUMBER = "917350906660";
 
 const SpecialOfferModal = ({ isOpen, onClose, onOpen }) => {
   useEffect(() => {
@@ -32,7 +32,7 @@ I saw your Special Opening Offer on the website:
 Please provide more details on how to claim this offer! Thank you.`;
 
     const whatsappUrl = `https://wa.me/${STORE_WHATSAPP_NUMBER}?text=${encodeURIComponent(
-      message
+      message,
     )}`;
     window.open(whatsappUrl, "_blank");
   };
@@ -75,7 +75,13 @@ Please provide more details on how to claim this offer! Thank you.`;
             {/* Header */}
             <div className="special-offer-modal__header">
               <div className="header-title-wrap">
-                <div style={{ display: "flex", alignItems: "center", gap: "0.5rem" }}>
+                <div
+                  style={{
+                    display: "flex",
+                    alignItems: "center",
+                    gap: "0.5rem",
+                  }}
+                >
                   <span className="header-badge">Limited Time Offer</span>
                   <h3>Visioncura Optical Clinic</h3>
                 </div>
@@ -106,7 +112,9 @@ Please provide more details on how to claim this offer! Thank you.`;
                 <img
                   src="/special-opening-offer.png"
                   alt="Visioncura Special Opening Offer Flyer"
-                  onClick={() => window.open("/special-opening-offer.pdf", "_blank")}
+                  onClick={() =>
+                    window.open("/special-opening-offer.pdf", "_blank")
+                  }
                 />
               </div>
 
@@ -141,7 +149,9 @@ Please provide more details on how to claim this offer! Thank you.`;
               <div className="special-offer-modal__locations">
                 <div className="location-box">
                   <h4>📍 Boisar Clinic</h4>
-                  <p>Shop 006, Bldg K3/7, Ostwal Empire, Navapur Rd, Boisar (W)</p>
+                  <p>
+                    Shop 006, Bldg K3/7, Ostwal Empire, Navapur Rd, Boisar (W)
+                  </p>
                   <a href="tel:7350906660" className="call-link">
                     📞 Call: 7350906660
                   </a>
@@ -149,7 +159,9 @@ Please provide more details on how to claim this offer! Thank you.`;
 
                 <div className="location-box">
                   <h4>📍 Palghar Clinic</h4>
-                  <p>Shop 21, Neelshrishti Bldg, Opp Reliance Smart, Palghar (W)</p>
+                  <p>
+                    Shop 21, Neelshrishti Bldg, Opp Reliance Smart, Palghar (W)
+                  </p>
                   <a href="tel:9270906660" className="call-link">
                     📞 Call: 9270906660
                   </a>

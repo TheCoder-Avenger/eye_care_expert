@@ -4,7 +4,7 @@ import { useState } from "react";
 import Toast from "@components/Toast";
 import "./style.scss";
 
-const STORE_WHATSAPP_NUMBER = "919270906660";
+const STORE_WHATSAPP_NUMBER = "917350906660";
 
 // 30-minute intervals from 10:00 AM to 09:00 PM
 const SLOT_PERIODS = {
